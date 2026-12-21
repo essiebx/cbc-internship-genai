@@ -1,10 +1,48 @@
 # Day 1: How a language model works
 
-What I built: ...
+**What I built:** A Python program that reads the college handbook, converts text into tokens, counts consecutive word pairs (bigrams), and predicts the next word based on frequency.
 
-What it printed: ...
+**What it printed:** 8 documents, 488 tokens, 211 unique tokens, the most common words, and next-word predictions starting with `the` and `library`.
 
-What I learned: ...
+**What I learned:** How a language model uses word frequency to predict the next word. Today, I also learned that changing the starting word changes the prediction and that a model can generate text without necessarily understanding its meaning.
+
+## Experiment 1: Starting word = the
+
+**Words following 'the':**
+
+```python
+[('end', 2), ('due', 2), ('student', 2)]
+```
+
+**Prediction:**
+
+```text
+the end semester exam . the end semester
+```
+
+## Experiment 2: Starting word = library
+
+**Words following 'library':**
+
+```python
+[('the', 1), ('is', 1), ('page', 1)]
+```
+
+**Prediction:**
+
+```text
+library the end semester exam . the end
+```
+
+## Understanding the output
+
+The results are displayed as a list of tuples. Each tuple contains a word and the number of times that word appeared immediately after the starting word.
+
+For example, `('end', 2)` means that the word `end` followed `the` twice in the handbook.
+
+The numbers represent frequency counts, not probabilities. The model uses these counts to select the most frequent next word.
+
+Changing the starting word changes the context and therefore the generated prediction.
 
 ![output](output_day1.png)
 
