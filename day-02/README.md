@@ -1,10 +1,10 @@
 # Day 2: Prompt basics
 
-What I built: ...
+What I built: Created a reusable prompt template and a scoring function
 
-What it printed: ...
+What it printed: score 5/5 using my current scoring function.
 
-What I learned: ...
+What I learned: Using .format() allows us to create flexible and reusable prompt templates.
 
 ![output](output_day2.png)
 
