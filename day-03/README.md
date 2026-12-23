@@ -1,10 +1,10 @@
 # Day 3: Call an LLM API safely
 
-What I built: ...
+What I built: i didnt build anything howver i learned some things
 
-What it printed: ...
+What it printed: model type
 
-What I learned: ...
+What I learned: environment variables, api keys, timeouts, retries, stubs and gemini
 
 ![output](output_day3.png)
 
