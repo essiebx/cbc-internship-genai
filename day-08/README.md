@@ -1,10 +1,25 @@
 # Day 8: Answers with sources
 
-What I built: ...
+What I built: I built a python script that answers questions based on the documents provided. It uses TF-IDF to find the most relevant sentence and returns it as the answer. It also has a threshold to determine when to say "I do not know".
 
-What it printed: ...
+What it printed: I ran the script with a threshold of 0.20 and got the following output:
+Q: What is the late fee for tuition?
+A: No late fees are charged for tuition payments made after the deadline.
+[source: documents/2024-25-tuition-fees.pdf]
 
-What I learned: ...
+Q: How many books can I borrow?
+A: Students are allowed to borrow 5 books at a time.
+[source: documents/student-handbook-2024-25.pdf]
+
+Q: Is there a swimming pool?
+A: The college has a fully equipped gymnasium and a swimming pool for the students.
+[source: documents/student-handbook-2024-25.pdf]
+
+Q: When does the bus leave?
+A: The last bus leaves the campus at 6:00 PM.
+[source: documents/2024-25-tuition-fees.pdf]
+
+What I learned: I learned that TF-IDF can be used to find the most relevant sentence in a document and that a threshold can be used to determine when to say "I do not know". I also learned that
 
 ![output](output_day8.png)
 
