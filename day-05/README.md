@@ -1,10 +1,10 @@
 # Day 5: Semantic search
 
-What I built: ...
+What I built: Semantic search over the college handbook
 
-What it printed: ...
+What it printed: indexed lines
 
-What I learned: ...
+What I learned: Semantic search over the college handbook
 
 ![output](output_day5.png)
 
