@@ -1,10 +1,10 @@
 # Day 7: RAG: retrieve, then generate
 
-What I built: ...
+What I built: RAG pipeline that retrieves the 2 best chunks for a question and builds the prompt with the context, the ids to cite and the 'I do not know' rule.
 
-What it printed: ...
+What it printed: retrieved 4 (score 0.34) retrieved 21 (score 0.12) --- prompt sent to the model --- You are a college help desk. Answer ONLY from the context. Cite the [id] you used. If the context does not answer, say 'I do not know, please ask the office.'\n\nContext:\n[4] College of the Canyons Academic Calendar, 2024-2025\nSemester: Fall 2024 (16 weeks)\nInstruction: ENGL-202, Section 40023\nInstructor: Sarah Smith\nMeeting: Tuesdays, 6:30 PM - 9:40 PM in Room 311, Canyon Country Campus\nOffice Hours: Wednesdays, 11:00 AM - 1:00 PM in Room 212\nLast day to drop without a 'W': September 9, 2024\nLast day to withdraw with a 'W': November 4, 2024\nFinal Exam: December 17, 2024 at 6:00 PM (same meeting time)\nEnrollment Cap: 40 students\n\n[21] Policy: Late Work and Extensions\nStudents are expected to submit all assignments by the scheduled due dates. Late work will be penalized at a rate of 10% per day unless a prior extension has been granted.\nExtensions may be requested for documented emergencies (medical, family, or other crises).Requests should be submitted in writing (email or hard copy) at least 24 hours before the deadline, providing supporting documentation where possible.\nIn case of illness, students should notify the instructor as soon as possible. Missed exams or quizzes due to illness may be rescheduled at the instructor’s discretion.\nExtensions will not be granted for technical difficulties (e.g., computer or internet problems) unless the student has contacted the IT help desk and can provide documentation of the issue.Students are responsible for maintaining backups of all work.\n(continued next page)\n\nQuestion: what is the fine for a late library book?\n--- prompt size: 633 chars (the whole handbook is 19509)
 
-What I learned: ...
+What I learned: The smaller the prompt the faster and more accurate the response, you can get the context 
 
 ![output](output_day7.png)
 
