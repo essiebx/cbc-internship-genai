@@ -1,10 +1,10 @@
 # Day 6: Chunking documents
 
-What I built: ...
+What I built: chunking tool
 
-What it printed: ...
+What it printed: chunks of data/handbook
 
-What I learned: ...
+What I learned: chunking
 
 ![output](output_day6.png)
 
