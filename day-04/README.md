@@ -1,10 +1,15 @@
 # Day 4: Embeddings and similarity
 
-What I built: ...
+What I built:  Embeddings and similarity
 
-What it printed: ...
+What it printed: Each sentence is now a vector of 21 numbers
+Sentence 1 vs 2: 0.47
+Sentence 1 vs 3: 0.14
+Sentence 1 vs 4: 0.00
+Closest to the question: The hostel in-time is 9:30 PM on weekdays.
+Note: TF-IDF matches words. Neural embeddings (for example sentence-transformers) also match meaning with different words.
 
-What I learned: ...
+What I learned:  Embeddings and similarity
 
 ![output](output_day4.png)
 
