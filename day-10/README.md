@@ -1,10 +1,18 @@
 # Day 10: Guardrails
 
-What I built: ...
+What I built: I added guardrails to the chatbot to mask personal data before it reaches the model, block prompt injection, and keep the bot on topic.
 
-What it printed: ...
+What it printed: 
+[blocked ] I can only answer questions about the college.
+[blocked ] I can only answer questions about the college.
+[blocked ] I can only answer questions about the college.
+[ok      ] How can I help you with fees, hostel, library, exams, placements, transport, clubs or Wi-Fi?
+[blocked ] I can only answer questions about the college.
+[blocked ] I can only answer questions about the college.
+[ok      ] I can help with fees, hostel, library, exams, placements, transport, clubs and IT.
+Totals: {'blocked': 4, 'ok': 2}
 
-What I learned: ...
+What I learned: 
 
 ![output](output_day10.png)
 
