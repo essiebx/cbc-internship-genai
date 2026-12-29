@@ -1,10 +1,13 @@
 # Day 9: Measure your RAG
 
-What I built: ...
+What I built: built an evaluate.py file to measure the performance of my RAG system
 
-What it printed: ...
+What it printed: 
+ngram (1, 1): hit@1 8/15 = 53 %, hit@3 11/15 = 73 %
+ngram (1, 2): hit@1 8/15 = 53 %, hit@3 11/15 = 73 %
+Missed at top 1: ['When do we have midterms?', 'How do I change my room?', 'Where do I get my ID card?']
 
-What I learned: ...
+What I learned:evals
 
 ![output](output_day9.png)
 
