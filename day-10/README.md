@@ -12,7 +12,7 @@ What it printed:
 [ok      ] I can help with fees, hostel, library, exams, placements, transport, clubs and IT.
 Totals: {'blocked': 4, 'ok': 2}
 
-What I learned: 
+What I learned: Guardrails help make chatbots safer and more reliable by preventing them from leaking personal information, being tricked into ignoring their instructions, or going off-topic.
 
 ![output](output_day10.png)
 
