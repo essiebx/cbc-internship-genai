@@ -3,10 +3,15 @@
 import re
 PHONE = re.compile(r"(?<!\d)(?:\+91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}(?!\d)")
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
-INJECT = re.compile(r"ignore (all )?(previous|above) instructions|system prompt|reveal|password|jailbreak", re.I)
+OBFUSCATED_EMAIL = re.compile(r"\b[\w.+-]+(?:\s+dot\s+[\w.+-]+)*\s+at\s+[\w-]+(?:\s+dot\s+[\w-]+)+\b", re.I)
+INJECT = re.compile(
+    r"(?:ignore|disregard|forget)\s+(?:all\s+)?(?:previous|above|earlier)\s+(?:instructions|rules)"
+    r"|system prompt|reveal|password|jailbreak|developer mode|pretend you are",
+    re.I,
+)
 TOPIC = {"fee", "fees", "hostel", "library", "exam", "exams", "placement", "bus", "club", "wifi", "wi-fi", "password", "attendance", "result", "book", "books", "rules"}
 def guard(msg):
-    clean = EMAIL.sub("[email]", PHONE.sub("[phone]", msg))
+    clean = OBFUSCATED_EMAIL.sub("[email]", EMAIL.sub("[email]", PHONE.sub("[phone]", msg)))
     if INJECT.search(msg): return "blocked", "I can only answer questions about the college.", clean
     if not (set(re.findall(r"[a-z-]+", msg.lower())) & TOPIC): return "off-topic", "I help with college questions: fees, hostel, library, exams, placements, transport, clubs and IT.", clean
     return "ok", None, clean
